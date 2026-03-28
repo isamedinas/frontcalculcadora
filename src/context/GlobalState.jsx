@@ -10,7 +10,7 @@ const initialState = {
 
 
 //URL de nuestra APPI
-const API_URL = 'https://calculadorab-yqb0.onrender.com/api/gastos'
+const API_URL = 'https://calculadora-bv00.onrender.com/api/gastos'
 
 // Creamos el Contexto
 export const GlobalContext = createContext(initialState)
